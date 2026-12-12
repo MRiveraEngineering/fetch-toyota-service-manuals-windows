@@ -129,3 +129,22 @@ dist
 .DS_Store
 manuals/
 .idea/
+
+# MRiveraEngineering - Local and confidential files
+.env.*
+!.env.example
+*.bak
+*.pdf
+*.zip
+*.svgz
+Diagnostico_*.txt
+GitHub_Fase*.txt
+Chromium/
+downloads/
+credentials.json
+cookies.json
+storageState.json
+playwright/.auth/
+*.pem
+*.key
+.npmrc
